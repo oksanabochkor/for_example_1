@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AmanitaHub - Premium Amanita Mushrooms</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><ellipse cx='16' cy='14' rx='12' ry='8' fill='%23DC2626'/><circle cx='12' cy='12' r='1.5' fill='white'/><circle cx='18' cy='11' r='1.2' fill='white'/><path d='M 14 14 Q 14 22 14 25 L 18 25 Q 18 22 18 14 Z' fill='%23F5F5DC'/></svg>">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <a href="index.html" class="logo">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <ellipse cx="16" cy="14" rx="12" ry="8" fill="#DC2626" />
+                        <circle cx="12" cy="12" r="1.5" fill="white" />
+                        <circle cx="18" cy="11" r="1.2" fill="white" />
+                        <circle cx="15" cy="16" r="1" fill="white" />
+                        <circle cx="20" cy="14" r="1.3" fill="white" />
+                        <circle cx="10" cy="16" r="0.8" fill="white" />
+                        <path d="M 14 14 Q 14 22 14 25 L 18 25 Q 18 22 18 14 Z" fill="#F5F5DC" stroke="#E5E5CC" stroke-width="0.5"/>
+                        <ellipse cx="16" cy="25" rx="3" ry="1.5" fill="#E5E5CC" />
+                    </svg>
+                    <span class="brand-name">AmanitaHub</span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="desktop-nav">
+                    <a href="index.html" class="nav-link active" data-i18n="home">Home</a>
+                    <a href="catalog.html" class="nav-link" data-i18n="catalog">Catalog</a>
+                    <a href="about.html" class="nav-link" data-i18n="about">About Us</a>
+                    <a href="certificates.html" class="nav-link" data-i18n="certificates">Certificates</a>
+                </nav>
+
+                <!-- Right Actions -->
+                <div class="header-actions">
+                    <!-- Search - Desktop -->
+                    <div class="search-box desktop-only">
+                        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                        <input type="text" placeholder="Search products..." data-i18n-placeholder="search">
+                    </div>
+
+                    <!-- Language Switcher -->
+                    <div class="language-switcher">
+                        <button class="lang-btn active" data-lang="en">EN</button>
+                        <button class="lang-btn" data-lang="ua">UA</button>
+                    </div>
+
+                    <!-- Cart -->
+                    <a href="cart.html" class="cart-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        <span class="cart-count">0</span>
+                    </a>
+
+                    <!-- Mobile Menu Button -->
+                    <button class="mobile-menu-btn">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Search -->
+            <div class="mobile-search">
+                <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.35-4.35"></path>
+                </svg>
+                <input type="text" placeholder="Search products..." data-i18n-placeholder="search">
+            </div>
+
+            <!-- Mobile Navigation -->
+            <nav class="mobile-nav">
+                <a href="index.html" class="nav-link active" data-i18n="home">Home</a>
+                <a href="catalog.html" class="nav-link" data-i18n="catalog">Catalog</a>
+                <a href="about.html" class="nav-link" data-i18n="about">About Us</a>
+                <a href="certificates.html" class="nav-link" data-i18n="certificates">Certificates</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1650068821767-acd469a52c32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmb3Jlc3QlMjBtdXNocm9vbXMlMjBuYXR1cmV8ZW58MXx8fHwxNzYzMTA2MzU4fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Forest mushrooms">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content">
+                <h1 data-i18n="heroTitle">Premium Amanita Mushrooms</h1>
+                <p class="hero-subtitle" data-i18n="heroSubtitle">Natural, Eco-Friendly, Certified Quality</p>
+                <div class="hero-buttons">
+                    <a href="catalog.html" class="btn btn-primary" data-i18n="shopNow">Shop Now</a>
+                    <a href="about.html" class="btn btn-secondary" data-i18n="learnMore">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Eco Message -->
+        <section class="eco-message">
+            <div class="container">
+                <svg class="icon-large" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                    <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+                </svg>
+                <p data-i18n="ecoMessage">We harvest sustainably and deliver nature's finest mushrooms to your door</p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-preview">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h2 data-i18n="aboutTitle">About AmanitaHub</h2>
+                        <p data-i18n="aboutText">We are dedicated to providing the highest quality Amanita mushrooms, harvested sustainably from pristine forests. Our eco-friendly approach ensures that nature remains untouched for future generations.</p>
+                        <a href="about.html" class="btn btn-green" data-i18n="learnMore">Learn More</a>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1582008104926-f3048e757d27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxuYXR1cmFsJTIwb3JnYW5pYyUyMHByb2R1Y3RzfGVufDF8fHx8MTc2MzAxODY1NXww&ixlib=rb-4.1.0&q=80&w=1080" alt="Natural products">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="featured-products">
+            <div class="container">
+                <h2 data-i18n="featuredProducts">Featured Products</h2>
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1624627413718-b7c268f2290a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhbWFuaXRhJTIwbXVzY2FyaWElMjBtdXNocm9vbXxlbnwxfHx8fDE3NjMxMDYzNTh8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Amanita Muscaria Caps">
+                        </div>
+                        <div class="product-info">
+                            <h3>Amanita Muscaria Caps</h3>
+                            <p class="product-price"><span data-i18n="from">from</span> $25</p>
+                            <a href="catalog.html" class="btn btn-green btn-block" data-i18n="shopNow">Shop Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1638061536113-35f500e06454?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkcmllZCUyMG11c2hyb29tc3xlbnwxfHx8fDE3NjMxMDM0MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Premium Dried Amanita">
+                        </div>
+                        <div class="product-info">
+                            <h3>Premium Dried Amanita</h3>
+                            <p class="product-price"><span data-i18n="from">from</span> $35</p>
+                            <a href="catalog.html" class="btn btn-green btn-block" data-i18n="shopNow">Shop Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1650068821767-acd469a52c32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmb3Jlc3QlMjBtdXNocm9vbXMlMjBuYXR1cmV8ZW58MXx8fHwxNzYzMTA2MzU4fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Wild Harvest Collection">
+                        </div>
+                        <div class="product-info">
+                            <h3>Wild Harvest Collection</h3>
+                            <p class="product-price"><span data-i18n="from">from</span> $45</p>
+                            <a href="catalog.html" class="btn btn-green btn-block" data-i18n="shopNow">Shop Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews -->
+        <section class="reviews">
+            <div class="container">
+                <h2 data-i18n="customerReviews">Customer Reviews</h2>
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p>Excellent quality and fast delivery. Highly recommend!</p>
+                        <p class="reviewer">— Maria K.</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p>Best source for authentic Amanita mushrooms.</p>
+                        <p class="reviewer">— John D.</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p>Professional service and premium products.</p>
+                        <p class="reviewer">— Anna P.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wholesale Banner -->
+        <section class="wholesale-banner">
+            <div class="container">
+                <svg class="icon-large" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M16.5 9.4 7.55 4.24"></path>
+                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                    <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                    <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                </svg>
+                <h2 data-i18n="wholesaleTitle">Wholesale Available</h2>
+                <p data-i18n="wholesaleText">Special prices for bulk orders over 1kg</p>
+                <a href="catalog.html" class="btn btn-white" data-i18n="wholesaleButton">Contact Us</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand Column -->
+                <div class="footer-col">
+                    <div class="footer-brand">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <ellipse cx="16" cy="14" rx="12" ry="8" fill="#DC2626" />
+                            <circle cx="12" cy="12" r="1.5" fill="white" />
+                            <circle cx="18" cy="11" r="1.2" fill="white" />
+                            <path d="M 14 14 Q 14 22 14 25 L 18 25 Q 18 22 18 14 Z" fill="#F5F5DC"/>
+                        </svg>
+                        <span class="brand-name">AmanitaHub</span>
+                    </div>
+                    <p class="footer-text">Premium Amanita mushrooms, sustainably harvested and certified organic.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-col">
+                    <h3 data-i18n="quickLinks">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-i18n="home">Home</a></li>
+                        <li><a href="catalog.html" data-i18n="catalog">Catalog</a></li>
+                        <li><a href="about.html" data-i18n="about">About Us</a></li>
+                        <li><a href="certificates.html" data-i18n="certificates">Certificates</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-col">
+                    <h3 data-i18n="contactUs">Contact Us</h3>
+                    <ul class="contact-list">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                            </svg>
+                            <!-- TODO: Replace with your contact email -->
+                            <a href="mailto:info@amanitahub.com">info@amanitahub.com</a>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <!-- TODO: Replace with your phone number -->
+                            <a href="tel:+380123456789">+380 12 345 6789</a>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <!-- TODO: Replace with your address -->
+                            <span>Kyiv, Ukraine</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="footer-col">
+                    <h3 data-i18n="sendMessage">Send Message</h3>
+                    <form id="contactForm" class="contact-form">
+                        <input type="text" placeholder="Your Name" data-i18n-placeholder="yourName" required>
+                        <input type="email" placeholder="Your Email" data-i18n-placeholder="yourEmail" required>
+                        <textarea placeholder="Message" data-i18n-placeholder="message" rows="3" required></textarea>
+                        <button type="submit" class="btn btn-red btn-block" data-i18n="send">Send</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Certificates -->
+            <div class="footer-certificates">
+                <h3 data-i18n="certificates">Certificates</h3>
+                <div class="certificates-grid">
+                    <div class="cert-badge">
+                        <p>EU Organic</p>
+                        <small>Certified</small>
+                    </div>
+                    <div class="cert-badge">
+                        <p>Quality Assured</p>
+                        <small>ISO 22000</small>
+                    </div>
+                    <div class="cert-badge">
+                        <p>Eco Harvested</p>
+                        <small>FSC Certified</small>
+                    </div>
+                    <div class="cert-badge">
+                        <p>Lab Tested</p>
+                        <small>Third Party</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                <p data-i18n="rights">© 2025 AmanitaHub. All rights reserved.</p>
+                <p class="footer-small">Built with sustainability in mind | Eco-friendly packaging</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

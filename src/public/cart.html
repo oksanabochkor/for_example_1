@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - AmanitaHub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><ellipse cx="16" cy="14" rx="12" ry="8" fill="#DC2626"/><circle cx="12" cy="12" r="1.5" fill="white"/><path d="M 14 14 Q 14 22 14 25 L 18 25 Q 18 22 18 14 Z" fill="#F5F5DC"/><ellipse cx="16" cy="25" rx="3" ry="1.5" fill="#E5E5CC"/></svg>
+                    <span class="brand-name">AmanitaHub</span>
+                </a>
+                <nav class="desktop-nav">
+                    <a href="index.html" class="nav-link" data-i18n="home">Home</a>
+                    <a href="catalog.html" class="nav-link" data-i18n="catalog">Catalog</a>
+                    <a href="about.html" class="nav-link" data-i18n="about">About Us</a>
+                    <a href="certificates.html" class="nav-link" data-i18n="certificates">Certificates</a>
+                </nav>
+                <div class="header-actions">
+                    <div class="language-switcher">
+                        <button class="lang-btn active" data-lang="en">EN</button>
+                        <button class="lang-btn" data-lang="ua">UA</button>
+                    </div>
+                    <a href="cart.html" class="cart-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <button class="mobile-menu-btn"><span></span><span></span><span></span></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="cart-page">
+        <div class="container">
+            <h1 id="pageTitle" data-i18n="yourCart">Your Cart</h1>
+            
+            <!-- Empty Cart State -->
+            <div id="emptyCart" class="cart-empty" style="display: none;">
+                <div class="cart-empty-icon">🍄</div>
+                <h2 data-i18n="emptyCart">Your cart is empty</h2>
+                <a href="catalog.html" class="btn btn-green" data-i18n="continueShopping">Continue Shopping</a>
+            </div>
+
+            <!-- Cart with Items -->
+            <div id="cartWithItems" style="display: none;">
+                <div class="cart-grid">
+                    <div id="cartItems" class="cart-items"></div>
+                    <div class="cart-summary" id="cartSummary">
+                        <h3>Order Summary</h3>
+                        <div class="summary-row"><span>Subtotal:</span><span id="subtotal">$0.00</span></div>
+                        <div class="summary-row"><span>Shipping:</span><span>Calculated at checkout</span></div>
+                        <div class="summary-total">
+                            <div class="summary-row"><span data-i18n="total">Total:</span><span id="total">$0.00</span></div>
+                        </div>
+                        <div class="summary-buttons">
+                            <button id="checkoutBtn" class="btn btn-red btn-large btn-block" data-i18n="proceedToCheckout">Proceed to Checkout</button>
+                            <a href="catalog.html" class="btn btn-block" style="background: var(--color-gray-100); color: var(--color-gray-700)" data-i18n="continueShopping">Continue Shopping</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Checkout Form -->
+            <div id="checkoutSection" class="checkout-form" style="display: none;">
+                <h3 data-i18n="customerInfo">Customer Information</h3>
+                <form id="checkoutForm">
+                    <div class="form-group">
+                        <label data-i18n="fullName">Full Name *</label>
+                        <input type="text" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="phone">Phone *</label>
+                        <input type="tel" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="email">Email *</label>
+                        <input type="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="address">Delivery Address *</label>
+                        <textarea name="address" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="comment">Comment (optional)</label>
+                        <textarea name="comment"></textarea>
+                    </div>
+
+                    <h3 data-i18n="paymentMethod">Payment Method</h3>
+                    <div class="payment-methods">
+                        <label class="payment-option active">
+                            <input type="radio" name="payment" value="liqpay" checked>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+                            <div class="payment-info">
+                                <p>LiqPay</p>
+                                <small>Card payment (Ukraine)</small>
+                            </div>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="paypal">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+                            <div class="payment-info">
+                                <p>PayPal</p>
+                                <small>International payment</small>
+                            </div>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="applepay">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+                            <div class="payment-info">
+                                <p>Apple Pay</p>
+                                <small>Quick checkout</small>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="checkout-total">
+                        <div class="summary-row"><span data-i18n="total">Total:</span><span id="checkoutTotal">$0.00</span></div>
+                    </div>
+
+                    <div class="checkout-buttons">
+                        <button type="button" id="backBtn" class="btn" style="background: var(--color-gray-100); color: var(--color-gray-700)">Back</button>
+                        <button type="submit" class="btn btn-red" data-i18n="placeOrder">Place Order</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p data-i18n="rights">© 2025 AmanitaHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Cart Page Logic
+        function initCartPage() {
+            renderCart();
+            document.getElementById('checkoutBtn')?.addEventListener('click', showCheckout);
+            document.getElementById('backBtn')?.addEventListener('click', hideCheckout);
+            document.getElementById('checkoutForm')?.addEventListener('submit', handleCheckout);
+            
+            // Payment option selection
+            document.querySelectorAll('.payment-option').forEach(option => {
+                option.addEventListener('click', function() {
+                    document.querySelectorAll('.payment-option').forEach(o => o.classList.remove('active'));
+                    this.classList.add('active');
+                    this.querySelector('input[type="radio"]').checked = true;
+                });
+            });
+        }
+
+        function renderCart() {
+            const cart = window.AmanitaHub.cart();
+            const emptyDiv = document.getElementById('emptyCart');
+            const cartDiv = document.getElementById('cartWithItems');
+            const itemsDiv = document.getElementById('cartItems');
+
+            if (cart.length === 0) {
+                emptyDiv.style.display = 'block';
+                cartDiv.style.display = 'none';
+                return;
+            }
+
+            emptyDiv.style.display = 'none';
+            cartDiv.style.display = 'block';
+
+            itemsDiv.innerHTML = cart.map((item, index) => `
+                <div class="cart-item">
+                    <div class="cart-item-content">
+                        <div class="cart-item-image">
+                            <img src="${item.image}" alt="${item.name}">
+                        </div>
+                        <div class="cart-item-info">
+                            <h3>${item.name}</h3>
+                            <p class="cart-item-weight">${item.weightLabel || item.weight + 'g'}</p>
+                            <p class="cart-item-price">${window.AmanitaHub.formatPrice(item.price)}</p>
+                        </div>
+                        <div class="cart-item-actions">
+                            <button class="cart-item-remove" onclick="window.AmanitaHub.removeFromCart(${index})">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+                            </button>
+                            <div class="quantity-controls">
+                                <button class="quantity-btn" onclick="window.AmanitaHub.updateCartItemQuantity(${index}, ${item.quantity - 1})">−</button>
+                                <span class="quantity-value">${item.quantity}</span>
+                                <button class="quantity-btn" onclick="window.AmanitaHub.updateCartItemQuantity(${index}, ${item.quantity + 1})">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            const total = window.AmanitaHub.getCartTotal();
+            document.getElementById('subtotal').textContent = window.AmanitaHub.formatPrice(total);
+            document.getElementById('total').textContent = window.AmanitaHub.formatPrice(total);
+            document.getElementById('checkoutTotal').textContent = window.AmanitaHub.formatPrice(total);
+        }
+
+        function showCheckout() {
+            document.getElementById('cartWithItems').style.display = 'none';
+            document.getElementById('checkoutSection').style.display = 'block';
+            document.getElementById('pageTitle').textContent = window.AmanitaHub.translations[window.AmanitaHub.currentLanguage()].checkout;
+        }
+
+        function hideCheckout() {
+            document.getElementById('cartWithItems').style.display = 'block';
+            document.getElementById('checkoutSection').style.display = 'none';
+            document.getElementById('pageTitle').textContent = window.AmanitaHub.translations[window.AmanitaHub.currentLanguage()].yourCart;
+        }
+
+        function handleCheckout(e) {
+            e.preventDefault();
+            const formData = new FormData(e.target);
+            const payment = formData.get('payment');
+            
+            // TODO: Implement payment gateway integration
+            if (payment === 'liqpay') {
+                console.log('Processing LiqPay payment...');
+                alert('LiqPay integration: Add your API keys in script.js');
+            } else if (payment === 'paypal') {
+                console.log('Processing PayPal payment...');
+                alert('PayPal integration: Add your merchant ID in script.js');
+            } else if (payment === 'applepay') {
+                console.log('Processing Apple Pay payment...');
+                alert('Apple Pay integration: Add domain verification file');
+            }
+        }
+
+        // Override cart update to re-render
+        const originalUpdate = window.AmanitaHub.updateCartItemQuantity;
+        window.AmanitaHub.updateCartItemQuantity = function(index, quantity) {
+            originalUpdate(index, quantity);
+            renderCart();
+        };
+
+        const originalRemove = window.AmanitaHub.removeFromCart;
+        window.AmanitaHub.removeFromCart = function(index) {
+            originalRemove(index);
+            renderCart();
+        };
+    </script>
+</body>
+</html>
